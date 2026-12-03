@@ -1,0 +1,8 @@
+# Text files are stored with LF and checked out with the native line ending
+# (same policy as SmartPendant, so the shared protocol header stays diffable)
+* text=auto
+
+# Firmware images: kept byte for byte
+*.hex -text
+*.bin binary
+*.elf binary

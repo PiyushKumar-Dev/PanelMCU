@@ -4,7 +4,7 @@ Firmware for the operator panel MCU (STM32F411CEU6 BlackPill) of the SmartPendan
 It reads the panel buttons, switches, Gray-code selectors and MPG handwheel and streams their state to
 SmartPendant over UART. It never talks to the grblHAL controller and never controls motors.
 
-Protocol, pin map and build instructions: see `../docs/` (PROTOCOL.md, PINMAP.md, BUILD_FLASH.md).
+Protocol, pin map and build instructions: see `../SmartPendant/docs/` (PROTOCOL.md, PINMAP.md, BUILD_FLASH.md).
 
 `App/PanelProtocol.h` is the link protocol header shared with SmartPendant
 (`SmartPendant/Application/PanelProtocol.h`). The two copies must stay identical:
@@ -28,9 +28,9 @@ or aux loads.** Flash with an ST-Link over SWD (the panel's USB pins are inputs,
 
 | File | What |
 |---|---|
-| `App/config.h`, `App/config.c` | Pin map (docs/PINMAP.md, option P1), Gray tables, timings - change wiring here |
+| `App/config.h`, `App/config.c` | Pin map (../SmartPendant/docs/PINMAP.md, option P1), Gray tables, timings - change wiring here |
 | `App/inputs.*` | Debounce, press counters, selector stability, STARTUP, stuck push buttons |
-| `App/link.*` | When to send HELLO / STATUS (docs/PROTOCOL.md section 5) |
+| `App/link.*` | When to send HELLO / STATUS (../SmartPendant/docs/PROTOCOL.md section 5) |
 | `App/mpg.h` | 16-bit encoder timer -> 32-bit count |
 | `App/led.h` | Status LED patterns |
 | `App/sim.*` | PANEL_SIM pattern |

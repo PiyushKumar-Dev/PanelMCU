@@ -8,7 +8,7 @@ Protocol, pin map and build instructions: see `../SmartPendant/docs/` (PROTOCOL.
 
 `App/PanelProtocol.h` is the link protocol header shared with SmartPendant
 (`SmartPendant/Application/PanelProtocol.h`). The two copies must stay identical:
-edit both, then run `../tools/check_shared.sh`. Its host test is
+edit both, then run `../SmartPendant/tools/check_shared.sh`. Its host test is
 `SmartPendant/Tests/host/panel_protocol.c`, which compiles the header as C11 and C++17.
 
 ## Build (Linux / WSL, arm-none-eabi-gcc, CMake, Ninja)
